@@ -10,6 +10,8 @@ But the most interesting question is how can we communicate them?, in the past i
 
 A lot of social networking, a lot of intelligence agencies, a lot of surveillance. and the question is not about if you have something to hide, the question is related to privacy. So, we have the right to privacy.
 
+Cryptography will help us to protect our privacy, and the idea is simple... mathematics. it does not matter if someone has all the money in the world and the best computers. He has to resolve a very difficult problem. Maybe we never have a lot money and computers to compete with governments, for example. Now all we can do is to be smarter. 
+
 Before the systems only need authenticity, confidentiality and integrity. where is anonymity?. All these features are in layer 4, but what about layer 7?. 
 
 The idea behind Coherence is provide an underlay to create new ways which let us communicate in many different ways to share our ideas, experiences or whatever you want to say or share. 
