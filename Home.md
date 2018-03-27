@@ -18,7 +18,7 @@ On the other hand the performance is not good because some of them are openssl w
   
 And finally each lib has its own API which depends on what language was made, it can not be used like a standard.
 
-In summary there was not a full featured lib, bad performance and lack of standard.
+In summary there was not a full featured lib, not nice performance and lack of standard.
 
 ## How?
 There are many good ideas to resolve this problem, but the big choice was create an V8 module or create a TCP server. TCP server won.
@@ -30,5 +30,7 @@ There are many good ideas to resolve this problem, but the big choice was create
 
 With these points we can have a full featured cryptographic server, nice performance and standard to access the API  to perform the operations.
 
+## What?
+So welcome to Coherence cryptographic server.
 
  
