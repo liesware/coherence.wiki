@@ -14,4 +14,21 @@ Coherence is a cryptographic server, coherence is and TCP server which provides 
 ## Why?
 Well, I have been working with cryptographic libs like cryptopp, so when I started to program on node.js, I realized that I did not have full featured lib on node.js like cryptopp, on node.js exists a lot of libs which give you almost what you need.
 
+On the other hand the performance is not good because some of them are openssl wrappers, or they are written on pure javascript, for lightweight apps are not problem, but when the concurrent connections increase it is not nice, because you can have a performance problem with cryptographic operations. 
   
+And finally each lib has its own API which depends on what language was made, it can not be used like a standard.
+
+In summary there was not a full featured lib, bad performance and lack of standard.
+
+## How?
+There are many good ideas to resolve this problem, but the big choice was create an V8 module or create a TCP server. TCP server won.
+
+1. Program on C and C++
+2. Create an interface to cryptopp.
+3. Use libuv to manage connections.
+4. Use rapidjson to have access an API.
+
+With these points we can have a full featured cryptographic server, nice performance and standard to access the API  to perform the operations.
+
+
+ 
