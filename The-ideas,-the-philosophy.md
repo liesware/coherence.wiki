@@ -10,8 +10,10 @@ But the most interesting question is how can we communicate them?, in the past i
 
 A lot of social networking, a lot of intelligence agencies, a lot of surveillance. and the question is not about if you have something to hide, the question is related to privacy. So, we have the right to privacy.
 
-Before the systems only need authenticity, confidentiality and integrity. where is anonymity?. All these features are in layer 4, but what about layer 7? 
+Before the systems only need authenticity, confidentiality and integrity. where is anonymity?. All these features are in layer 4, but what about layer 7?. 
 
-The idea behind Coherence is provide an underlay to create new ways which let us communicate in many different ways to share our ideas, experiences or whatever you want to say  or share.
+The idea behind Coherence is provide an underlay to create new ways which let us communicate in many different ways to share our ideas, experiences or whatever you want to say or share. We need authenticity, confidentiality, integrity and anonymity systems/webapps. 
 
+Http has become standard. So, we need webapps and ideas like Silk Road (this market is highly questionable) "Eliminate violence from streets".
 
+ 
