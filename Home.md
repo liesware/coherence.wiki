@@ -28,9 +28,9 @@ There are many good ideas to resolve this problem, but the big choice was create
 3. Use libuv to manage connections.
 4. Use rapidjson to parse.
 
-With these points we have a cryptographic server, better performance and standard to access the API  to perform the cryptographic operations. The best you can use you favourite language programming, it is easy to integrate and it is to use.
+With these points we have a cryptographic server, better performance and standard to access the API  to perform the cryptographic operations. The best you can use your favourite language programming, it is easy to integrate, it is easy to use and... the migration is almost painless.
 
-## What?
+## So, What?
 Welcome to Coherence Cryptographic Server.
 
  
