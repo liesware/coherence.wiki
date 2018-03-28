@@ -18,7 +18,7 @@ On the other hand the performance is not good because some of them are openssl w
   
 And finally each lib has its own API which depends on what language was made, it can not be used like a standard.
 
-In summary there was not a full featured lib, not nice performance and lack of standard.
+In summary there was not a lib like cryptopp, possible not nice performance and lack of standard.
 
 ## How?
 There are many good ideas to resolve this problem, but the big choice was create an V8 module or create a TCP server. TCP server won.
@@ -26,11 +26,11 @@ There are many good ideas to resolve this problem, but the big choice was create
 1. Program on C and C++
 2. Create an interface to cryptopp.
 3. Use libuv to manage connections.
-4. Use rapidjson to have access an API.
+4. Use rapidjson to parse.
 
-With these points we can have a full featured cryptographic server, nice performance and standard to access the API  to perform the operations.
+With these points we have a cryptographic server, better performance and standard to access the API  to perform the cryptographic operations. The best you can use you favourite language programming, it is easy to integrate and it is to use.
 
 ## What?
-So welcome to Coherence cryptographic server.
+Welcome to Coherence Cryptographic Server.
 
  
