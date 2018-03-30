@@ -19,5 +19,5 @@ The idea behind Coherence is provide an underlay to create new ways which let us
 
 Http has become standard. So, we need ideas like Silk Road (this market is highly questionable) "Eliminate violence from streets". We need authenticity, confidentiality, integrity and anonymity in this world , in the new http apps. 
 
-I do not like black or white, maybe grey and someday possibly grey becomes emptiness.
+> I do not like black or white, maybe grey and someday possibly grey becomes emptiness.
  
