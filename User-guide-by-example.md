@@ -64,3 +64,5 @@ Verify the password "0123456789ABCDEF" with argon2i from pwd given.
 
 * family: (argon2i, argon2d, argon2id)
 * Note 1: plaintext hex strings , first are decode and then applies algorithm
+
+## POLY1305
