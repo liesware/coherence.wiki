@@ -13,7 +13,7 @@ But the most interesting question is how can we communicate them?, in the past i
 To protect our privacy the idea is simple...cryptography, behind cryptography is to resolve a very difficult problems, behind it is mathematics and mathematics are exact (https://math.stackexchange.com/questions/1860012/is-math-an-exact-science). Now all we can do is to be smarter. 
 
 
-> Before the systems only need authenticity, confidentiality and integrity. where is anonymity?. 
+> Before the systems only need authenticity, confidentiality and integrity. Now we ask where is anonymity?. 
 
 The idea behind Coherence is provide an underlay to create new ways which let us communicate in many different ways to share our ideas, experiences or whatever you want. 
 
