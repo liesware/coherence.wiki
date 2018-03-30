@@ -28,7 +28,6 @@ http://man7.org/tlpi/
 https://access.redhat.com/documentation/en/red-hat-enterprise-linux/
 
 ## C
-secure programming cookbook for c and c++
 http://www.tldp.org/HOWTO/Program-Library-HOWTO/
 
 ## Security
