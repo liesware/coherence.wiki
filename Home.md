@@ -9,12 +9,12 @@
 * https://www.activism.net/cypherpunk/manifesto.html
 
 ## Overview
-Coherence is a cryptographic server, coherence is and TCP server which provides an json interface to perform cryptographic operations like encrypt, decrypt, digital signatures, key exchange, message authentication code, random numbers, hash functions.
+Coherence is a cryptographic server. Coherence is and TCP server which provides an json interface to perform cryptographic operations like encrypt, digital signatures, key exchange, message authentication code, random numbers, hash functions. Basically HSM core features.
 
 ## Why?
-Well, I have been working with cryptographic libs like cryptopp, so when I started to program on node.js, I realized that I did not have full featured lib on node.js like cryptopp, on node.js exists a lot of libs which give you almost what you need.
+Well, I have been working with cryptographic libs like cryptopp, so when I started to program on node.js, I realized that I did not have full featured lib on node.js like cryptopp, on node.js exist a lot of libs which give you almost what you need.
 
-On the other hand the performance is not good because some of them are openssl wrappers, or they are written on pure javascript, for lightweight apps are not problem, but when the concurrent connections increase it is not nice, because you can have a performance problem with cryptographic operations. 
+On the other hand the performance is not good because some of them are openssl wrappers, or they are written on pure javascript, for lightweight apps are not problem, but when the concurrent connections increase it could be not nice, because you could have a performance problem with cryptographic operations. 
   
 And finally each lib has its own API which depends on what language was made, it can not be used like a standard.
 
@@ -28,9 +28,9 @@ There are many good ideas to resolve this problem, but the big choice was create
 3. Use libuv to manage connections.
 4. Use rapidjson to parse.
 
-With these points we have a cryptographic server, better performance and standard to access the API  to perform the cryptographic operations. The best you can use your favourite language programming, it is easy to integrate, it is easy to use and... the migration is almost painless.
+With these points we have a cryptographic server, better performance and standard to access to the API  to perform  cryptographic operations. The best you can use your favourite language programming, it is easy to integrate, it is easy to use and... the migration is almost painless.
 
 ## So, What?
-Welcome to Coherence Cryptographic Server.
+Welcome to Coherence Cryptographic Server, an alternative to HSM core features.
 
  
