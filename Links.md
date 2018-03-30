@@ -1,8 +1,6 @@
 # Abstract
 Useful links
 
-https://www.youtube.com/watch?v=i85fX9-sKYo
-
 ## Cryptography 
 http://www.crypto-textbook.com/
 
@@ -16,8 +14,12 @@ http://www.ecrypt.eu.org/stream/
 
 https://password-hashing.net/
 
-# Cypherpunk
+## Cypherpunk
 https://www.activism.net/
+
+https://www.youtube.com/watch?v=i85fX9-sKYo
+
+https://www.youtube.com/watch?v=ektKtroaR4o
 
 ## Linux
 http://advancedlinuxprogramming.com/
