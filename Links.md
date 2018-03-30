@@ -1,4 +1,5 @@
 # Abstract
+Useful links
 
 ## Cryptography 
 http://www.crypto-textbook.com/
@@ -9,8 +10,9 @@ http://www.cryptovirology.com/
 
 https://csrc.nist.gov/Projects/Cryptographic-Research
 
-## Stream ciphers
 http://www.ecrypt.eu.org/stream/
+
+https://password-hashing.net/
 
 # Cypherpunk
 https://www.activism.net/
