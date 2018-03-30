@@ -18,7 +18,7 @@ Apply hash sha3_512 to file "mayhem.txt"
 * algorithm: (SHA3_512, SHA3_384, SHA3_256, SHA3_224, SHA_512, SHA_384, SHA_256, SHA_224, SHA_1 ,WHIRLPOOL , BLAKE2B)
 * plaintext hex strings , first are decode and then applies algorithm
 
-# Rand numbers
+## Rand numbers
 Generate  12 bytes with RAND_RP without entropy
 > {"version":1,"algorithm":"RAND_RP","length":12}
 
