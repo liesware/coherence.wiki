@@ -9,7 +9,7 @@
 * https://www.activism.net/cypherpunk/manifesto.html
 
 ## Overview
-Coherence is a cryptographic server. Coherence is and TCP server which provides an json interface to perform cryptographic operations like encrypt, digital signatures, key exchange, message authentication code, random numbers, hash functions. Basically HSM core features.
+Coherence is a cryptographic server. Coherence is and TCP server which provides a json interface to perform cryptographic operations like encrypt, digital signatures, key exchange, message authentication code, random numbers, hash functions. Basically HSM core features.
 
 ## Why?
 Well, I have been working with cryptographic libs like cryptopp, so when I started to program on node.js, I realized that I did not have full featured lib on node.js like cryptopp, on node.js exist a lot of libs which give you almost what you need.
@@ -29,6 +29,9 @@ There are many good ideas to resolve this problem, but the big choice was create
 4. Use rapidjson to parse.
 
 With these points we have a cryptographic server, better performance and standard to access to the API  to perform  cryptographic operations. The best you can use your favourite language programming, it is easy to integrate, it is easy to use and... the migration is almost painless.
+
+## Expected Future
+Maybe it could be a disruptive technology.
 
 ## So, What?
 Welcome to Coherence Cryptographic Server, an alternative to HSM core features.
