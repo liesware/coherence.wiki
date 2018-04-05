@@ -13,7 +13,7 @@ Ourself are removing privacy from our own hands. There are a lot of intelligence
 
 The idea behind Coherence is to give an underlay to create new ways to make untraceable: interactions, transactions, networks, markets, money. Overcome regulations, taxes, censorship. In few words create new ways which let us communicate with privacy. Privacy needs authenticity, confidentiality, integrity and anonymity but not only on L4 but too on L7.
 
-HTTP has become standard. So, we need ideas like Silk Road (this market is highly questionable) "Eliminate violence from streets". 
+HTTP has become standard. So, we need ideas like Silk Road (this market is highly questionable) "Eliminate violence from streets". We do not need copy-paste ideas, revolutionary ideas or new ideas, we have a lot of ideas and knowledge, we just need smarter ways to do stuff and resolve problems, sincere ideas.
 
 > I do not like black or white, maybe grey and someday possibly grey becomes emptiness.
  
