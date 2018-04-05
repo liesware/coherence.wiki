@@ -4,7 +4,7 @@ In this page, I explain the philosophy behind Coherence.
 So, Here I write about cypherpunk and related topics, so if you do not like these topics, please go on with next page, there could be a lot of bla bla bla for you.
 
 ## Coherence on L7
-This world is removing privacy form our hands. The question is not about if you have something to hide, the question is related to your privacy. A lot of intelligence agencies, a lot of surveillance, a lot of programs, Five Eyes, Six Eyes, Nine Eyes, Fourteen Eyes... PRISM and so on.
+This world is removing privacy from our hands. A lot of intelligence agencies, a lot of surveillance, a lot of programs, Five Eyes, Six Eyes, Nine Eyes, Fourteen Eyes... PRISM and so on. The question is not about if you have something to hide, the question is what do you want to share with the world?. 
 
 > "Privacy is the power to selectively reveal oneself to the world". Eric Hughes 
 
