@@ -81,29 +81,32 @@ Calculate POLY1305 to file "file_test/AB.mayhem" with the key and nonce given.
 
 
 ## HMAC
-Calculate HMAC-SHA3_512 to hex string "616263"
+Calculate HMAC-SHA3_512 to hex string "616263"  with the key given.
 > {"version":1,"algorithm":"HMAC","type":"string","plaintext":"616263","hex":1,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
 
-Calculate HMAC-SHA3_512 to string "abc"
+Calculate HMAC-SHA3_512 to string "abc"  with the key given
 > {"version":1,"algorithm":"HMAC","type":"string","plaintext":"abc","hex":0,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
 
-Calculate HMAC-SHA3_512 to string "abc"
+Calculate HMAC-SHA3_512 to string "abc"  with the key given
 > {"version":1,"algorithm":"HMAC","type":"string","plaintext":"abc","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
 
-Calculate HMAC-SHA3_512 to file "file_test/AB.mayhem"
+Calculate HMAC-SHA3_512 to file "file_test/AB.mayhem"  with the key given
 > {"version":1,"algorithm":"HMAC","type":"file","file":"file_test/AB.mayhem","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
 
 * family:  (SHA3_512, SHA3_384, SHA3_256, SHA3_224, SHA_512, SHA_384, SHA_256, SHA_224, SHA_1 ,WHIRLPOOL)
 * Note 1: plaintext hex strings , first are decode and then applies algorithm
 
 ## CMAC
-
+Calculate CMAC-AES to hex string "616263" with the key given
 > {"version":1,"algorithm":"CMAC","type":"string","plaintext":"616263","hex":1,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF" ,"family":"aes"}
 
+Calculate CMAC-AES to string "abc" with the key given
 > {"version":1,"algorithm":"CMAC","type":"string","plaintext":"abc","hex":0,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"aes"}
 
+Calculate CMAC-AES to string "abc" with the key given
 > {"version":1,"algorithm":"CMAC","type":"string","plaintext":"abc","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"aes"}
 
+Calculate CMAC-AES to file "file_test/AB.mayhem" with the key given
  > {"version":1,"algorithm":"CMAC","type":"file","file":"file_test/AB.mayhem","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"aes"}
 
 * family: ("aes", "rc6", "mars","serpent","twofish', "cast256")
@@ -111,12 +114,16 @@ Calculate HMAC-SHA3_512 to file "file_test/AB.mayhem"
 
 ## VMAC
 
-> {"version":1,"algorithm":"VMAC","type":"string","plaintext":"616263","hex":1,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","nonce":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}
+Calculate CMAC-AES to hex string "616263" with the key and iv given
+> {"version":1,"algorithm":"VMAC","type":"string","plaintext":"616263","hex":1,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}
 
+Calculate CMAC-AES to  string "abc" with the key and iv given
 > {"version":1,"algorithm":"VMAC","type":"string","plaintext":"abc","hex":0,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}
 
+Calculate CMAC-AES to  string "abc" with the key and iv given
 > {"version":1,"algorithm":"VMAC","type":"string","plaintext":"abc","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}
 
+Calculate CMAC-AES to file "file_test/AB.mayhem" with the key and iv given
 > {"version":1,"algorithm":"VMAC","type":"file","file":"file_test/AB.mayhem","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}
 
 * family: ("aes", "rc6", "mars","serpent","twofish', "cast256")
