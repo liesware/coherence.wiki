@@ -68,10 +68,10 @@ Verify the password "0123456789ABCDEF" with argon2i from pwd given.
 Calculate POLY1305 to hex string "616263" with the key, iv and nonce given.
 > {"version":1,"algorithm":"POLY1305","type":"string","plaintext":"616263","hex":1,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","nonce":"0123456789ABCDEF0123456789ABCDEF"}
 
-Calculate POLY1305 to  string "abc" with the key, iv and nonce given.
+Calculate POLY1305 to string "abc" with the key, iv and nonce given.
  > {"version":1,"algorithm":"POLY1305","type":"string","plaintext":"abc","hex":0,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","nonce":"0123456789ABCDEF0123456789ABCDEF"}
 
-Calculate POLY1305 to hex string "abc" with the key, iv and nonce given.
+Calculate POLY1305 to string "abc" with the key, iv and nonce given.
 > {"version":1,"algorithm":"POLY1305","type":"string","plaintext":"abc","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","nonce":"0123456789ABCDEF0123456789ABCDEF"}
 
 Calculate POLY1305 to file "file_test/AB.mayhem" with the key, iv and nonce given.
