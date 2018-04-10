@@ -49,7 +49,7 @@ Generate hash password with argon2i from string "mayhem" with t_cost, m_cost, pa
 * https://github.com/P-H-C/phc-winner-argon2
 * family: (argon2i, argon2d, argon2id)
 * plaintext hex strings , first are decode and then applies algorithm
-* Note 2: salt is a hex string
+* Note 1: salt is a hex string
 
 Verify the hex password "0123456789ABCDEF" with argon2i from pwd given.
 > {"algorithm": "ARGON2V", "family": "argon2i", "plaintext": "0123456789ABCDEF", "hex": 1, "pwd": "246172676F6E326924763D3139246D3D36353533362C743D31302C703D342451554A42516B464351554A42516B464351554A42516B464351554A42516B464351554A42516B464351554924363276556D62556E2B446D5253385539662F4855656545485262672B4844755631674B4C723956357A3730", "version": 1, "operation": "verify"}
@@ -78,6 +78,7 @@ Calculate POLY1305 to file "file_test/AB.mayhem" with the key and nonce given.
 > {"version":1,"algorithm":"POLY1305","type":"file","file":"file_test/AB.mayhem","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","nonce":"0123456789ABCDEF0123456789ABCDEF"}
 
 * Note 1: plaintext hex strings , first are decode and then applies algorithm
+* Note 2: key, nonce are hex strings
 
 
 ## HMAC
@@ -95,6 +96,7 @@ Calculate HMAC-SHA3_512 to file "file_test/AB.mayhem"  with the key given
 
 * family:  (SHA3_512, SHA3_384, SHA3_256, SHA3_224, SHA_512, SHA_384, SHA_256, SHA_224, SHA_1 ,WHIRLPOOL)
 * Note 1: plaintext hex strings , first are decode and then applies algorithm
+* Note 2: key is hex string
 
 ## CMAC
 Calculate CMAC-AES to hex string "616263" with the key given
@@ -111,6 +113,7 @@ Calculate CMAC-AES to file "file_test/AB.mayhem" with the key given
 
 * family: ("aes", "rc6", "mars","serpent","twofish', "cast256")
 * Note 1: plaintext hex strings , first are decode and then applies algorithm
+* Note 2: key is hex string
 
 ## VMAC
 
@@ -128,3 +131,4 @@ Calculate CMAC-AES to file "file_test/AB.mayhem" with the key and iv given
 
 * family: ("aes", "rc6", "mars","serpent","twofish', "cast256")
 * Note 1: plaintext hex strings , first are decode and then applies algorithm
+* Note 2: key,iv are hex strings
