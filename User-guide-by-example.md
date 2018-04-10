@@ -76,3 +76,16 @@ Calculate POLY1305 to string "abc" with the key, iv and nonce given.
 
 Calculate POLY1305 to file "file_test/AB.mayhem" with the key, iv and nonce given.
 > {"version":1,"algorithm":"POLY1305","type":"file","file":"file_test/AB.mayhem","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","iv":"0123456789ABCDEF0123456789ABCDEF","nonce":"0123456789ABCDEF0123456789ABCDEF"}
+
+## HMAC
+Calculate HMAC-SHA3_512 to hex string "616263"
+> {"version":1,"algorithm":"HMAC","type":"string","plaintext":"616263","hex":1,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
+
+Calculate HMAC-SHA3_512 to string "abc"
+> {"version":1,"algorithm":"HMAC","type":"string","plaintext":"abc","hex":0,"key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
+
+Calculate HMAC-SHA3_512 to string "abc"
+> {"version":1,"algorithm":"HMAC","type":"string","plaintext":"abc","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
+
+Calculate HMAC-SHA3_512 to file "file_test/AB.mayhem"
+> {"version":1,"algorithm":"HMAC","type":"file","file":"file_test/AB.mayhem","key":"0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}
