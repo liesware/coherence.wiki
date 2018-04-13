@@ -267,3 +267,4 @@ Decrypt the plaintext given with the privkey given
 * Note 2: keys are hex strings
 * Note 3: For string decryption the plaintext is hex
 * Note 4: hex parameter is optional 0 indicate string is not hex and 1 indicate string is hex, default 0.
+* Note 5: RSA does not support file encryption
