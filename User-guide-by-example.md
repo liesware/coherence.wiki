@@ -2,6 +2,30 @@
 When you send a json to Coherence, it only accepts (something like base64):
 > alphanum + "!\"#$%&\'()*+,-./:;<=>?@[\\]^_`{|}~  "
 
+```
+#!/usr/bin/env python
+
+import socket
+import json
+import os,binascii
+
+def sending(message):
+	ip = '127.0.0.1'
+	port = 6613
+	BUFFER_SIZE = 65536
+	s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+	s.connect((ip, port))
+	s.send(message)
+	data = s.recv(BUFFER_SIZE)
+	s.close()
+	return data
+
+data_js='{"version":1,"algorithm":"SHA3_512","type":"string","plaintext":"616263","hex":1}'
+sending(data_js)
+```
+Substitute data_js with your own json
+
+
 ## Hash
 Apply hash sha3_512 to hex string "616263"
 > {"version":1,"algorithm":"SHA3_512","type":"string","plaintext":"616263","hex":1}
