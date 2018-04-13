@@ -190,3 +190,8 @@ Decrypt with sosemanuk the file "file_test/AB.mayhem.enc" with the key and iv gi
 * Note 3: For string decryption the plaintext is hex
 * Note 4: For file encryption output is the name file + ".enc"
 * Note 5: For file decryption output is the name file + ".dec"
+* Note 6: Salsa20 uses 8 bit iv
+
+## Block
+
+
