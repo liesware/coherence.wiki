@@ -239,4 +239,9 @@ Encrypt with AES the file "file_test/AB.mayhem" with the key and iv given in mod
 Decrypt with AES the file "file_test/AB.mayhem.enc" with the key and iv given in mode ctr.
 > {"file": "file_test/AB.mayhem.enc", "algorithm": "AES", "plaintext": "file_test/AB.mayhem.enc", "iv": "82a8b44118d54f924b3b680b432b972e", "version": 1, "mode": "ctr", "key": "40475638b970df800b61a67308a9d3a1c3b7793987ea6399a1319334aa66042a", "operation": "dec", "type": "file"}
 
-
+* algorithm: ("AES","RC6","MARS","SERPENT","TWOFISH","CAST256")
+* Note 1: plaintext hex strings , first are decode and then applies algorithm
+* Note 2: key,iv are hex strings
+* Note 3: For string decryption the plaintext is hex
+* Note 4: For file encryption output is the name file + ".enc"
+* Note 5: For file decryption output is the name file + ".dec"
