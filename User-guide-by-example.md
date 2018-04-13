@@ -295,3 +295,9 @@ Verify the digital signature of string "Hello world" with pubkey given
 * Note 2: keys are hex strings
 * Note 3: For string decryption the plaintext is hex
 * Note 4: hex parameter is optional 0 indicate string is not hex and 1 indicate string is hex, default 0.
+* Note 5: to sign file is the same like RSA
+* Note 6: key length are 1024, 2048 and 3096
+
+## DH
+
+## ECC
