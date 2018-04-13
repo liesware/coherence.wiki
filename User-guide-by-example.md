@@ -158,3 +158,11 @@ Encrypt with sosemanuk the file "file_test/AB.mayhem" with the key and iv given.
 
 Decrypt with sosemanuk the file "file_test/AB.mayhem.enc" with the key and iv given.
 > {"file": "file_test/AB.mayhem.enc", "algorithm": "SOSEMANUK", "iv": "b7b6c3b588d06bc8f3d0eb48918dfd36", "version": 1, "key": "3ff44eca6261be2276ff25a54039eac8418f26750233018c2692f9c98e4ef53b", "operation": "dec", "type": "file"}
+
+
+* algorithm: ("SOSEMANUK", "SALSA20")
+* Note 1: plaintext hex strings , first are decode and then applies algorithm
+* Note 2: key,iv are hex strings
+* Note 3: For string decryption the plaintext is hex
+* Note 4: For file encryption output is the name file + ".enc"
+* Note 5: For file decryption output is the name file + ".dec"
