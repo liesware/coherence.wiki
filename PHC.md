@@ -74,7 +74,9 @@ Json to hash
 Json to verify
 
 ```json
-{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2 flavor","plaintext": "your password","hex":BOOL,"pwd":"Hex (hash arong2 string) ", "operation":"verify"}
+{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2 flavor",
+"plaintext": "your password","hex":BOOL,"pwd":"Hex (hash arong2 string) ", 
+"operation":"verify"}
 
 ```
 
