@@ -102,7 +102,7 @@ In this example We get WHIRLPOOL for _48656c6c6f20776f726c64210d0a0d0_ string.
 * _"hex":1_ indicates the string is a hex string
 * _"hex":0_ indicates the string is a ascii string
 * When hex doesn't appear indicates the same as _"hex":0_
-* _hex_ parameter only applies for strings
+* _hex_ parameter only applies for when _"type":"string"_
 
 ```
 data_js='{"version":1,"algorithm":"SHA_1","type":"file","file":"mayhem.txt"}'
