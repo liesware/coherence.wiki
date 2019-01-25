@@ -1,6 +1,8 @@
 # PHC
 [spec](https://password-hashing.net/)
 
+In order to understand _hex_ and _type_ parameters read [HASH](https://github.com/liesware/coherence/wiki/Hash) 
+
 ## Argon2
 [spec](https://github.com/P-H-C/phc-winner-argon2)
 
@@ -60,7 +62,6 @@ In order to understand t_cost, m_cost, parallelism and salt parameters, please r
 * On _argon2["family"]_ can be one of _{argon2i, argon2d, argon2id}_
 * On _argon2["operation"]_ can be _{hash, verify}_
 * ARGON2 only supports _"type":"string"_
-* in order to understand _hex_ and _type_ parameters read [HASH](https://github.com/liesware/coherence/wiki/Hash) 
 
 Json to hash
 
