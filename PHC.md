@@ -58,9 +58,23 @@ In this example We generate hash and validate password with argon2i from string 
 In order to understand t_cost, m_cost, parallelism and salt parameters, please read [spec](https://github.com/P-H-C/phc-winner-argon2).
 
 * On _argon2["family"]_ can be one of _{argon2i, argon2d, argon2id}_
+* On _argon2["operation"]_ can be _{hash, verify}_
 * ARGON2 only supports _"type":"string"_
 * in order to understand _hex_ and _type_ parameters read [HASH](https://github.com/liesware/coherence/wiki/Hash) 
 
+Json to hash
+
+```
+{ "version": 1 , "algorithm":"ARGON2" ,"family":"","plaintext": "your password","t_cost":INT,"m_cost":INT,"parallelism":INT,\
+"salt":"hex string","hashlen":INT, "hex": BOOL, "operation":"hash"}
+
+```
+Json to verify
+
+```
+{ "version": 1 , "algorithm":"ARGON2" ,"family":"","plaintext": "your password","hex":BOOL,"pwd":"Hex (hash arong2 string) ", "operation":"verify"}
+
+```
 
 In this tutorial We are protecting user's credentials with TLS and Argon2. It means the information is protected in motion, at rest, in use. 
 [End to end user credentials protection](https://scotch.io/@liesware/end-to-end-user-credentials-protection)
