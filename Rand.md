@@ -2,7 +2,7 @@
 
 # How to ???
 
-```
+```python
 #!/usr/bin/env python
 
 import socket
@@ -36,6 +36,6 @@ To add entropy we need to the parameter _"entropy": INT_
 
 Json to rand
 
-```
+```json
 {"version":1,"algorithm":"rand flavor","length":INT ,"entropy":INT}
 ```
