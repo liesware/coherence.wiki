@@ -53,15 +53,3 @@ Outputs:
 
 Uses:
 Performance is impportant, RFC 7693,  
-
-## Argon2
-[spec](https://password-hashing.net/)
-
-Description:
-Password hashing winner of  PHC.
-
-Outputs:
-Variable
-
-Uses:
-Highest resistance against GPU cracking attacks,  safest against side-channel attacks.
