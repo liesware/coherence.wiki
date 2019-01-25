@@ -66,7 +66,8 @@ In order to understand t_cost, m_cost, parallelism and salt parameters, please r
 Json to hash
 
 ```json
-{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2 flavor","plaintext": "your password","t_cost":INT,"m_cost":INT,"parallelism":INT,\
+{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2 flavor",
+"plaintext": "your password","t_cost":INT,"m_cost":INT,"parallelism":INT,
 "salt":"hex string","hashlen":INT, "hex": BOOL, "operation":"hash"}
 
 ```
