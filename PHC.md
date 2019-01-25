@@ -59,8 +59,8 @@ In this example We generate hash and validate password with argon2i from string 
 
 In order to understand t_cost, m_cost, parallelism and salt parameters, please read [spec](https://github.com/P-H-C/phc-winner-argon2).
 
-* On _argon2["family"]_ can be one of _{argon2i, argon2d, argon2id}_
-* On _argon2["operation"]_ can be _{hash, verify}_
+* On _argon2_js["family"]_ can be one of _{argon2i, argon2d, argon2id}_
+* On _argon2_js["operation"]_ can be _{hash, verify}_
 * ARGON2 only supports _"type":"string"_
 
 Json to hash
