@@ -69,7 +69,7 @@ Performance is impportant, RFC 7693,
 
 # How to ???
 
-```
+```python
 #!/usr/bin/env python
 
 import socket
