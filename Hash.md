@@ -19,3 +19,49 @@ General propuse, 3GPP TS 35.231, FIPS 202 , SP 800-185. TUAK, NIST, FIPS.
 [spec](https://csrc.nist.gov/publications/detail/fips/180/4/final)
 
 [SHA1 - class](https://www.youtube.com/watch?v=JIhZWgJA-9o&index=21&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
+
+Description:
+NSA cryptographic hash functions.
+
+Outputs:
+SHA2: 512, 384, 256, 224.
+SHA1: 160
+
+Uses:
+General propuse, backward compatibility. NIST, FIPS.
+
+## Whirlpool
+[spec](https://en.wikipedia.org/wiki/Whirlpool_(cryptography))
+
+Description:
+Hash based on AES.
+
+Outputs:
+512
+
+Uses:
+Performance is not impportant, ISO/IEC 10118-3,  NESSIE, ISO ,IEC.
+
+## Blake2b
+[spec](https://blake2.net/)
+
+Description:
+Faster hash than SHA-3, SHA2, SHA1, MD5  and at least as secure as the latest standard SHA-3.
+
+Outputs:
+512
+
+Uses:
+Performance is impportant, RFC 7693,  
+
+## Argon2
+[spec](https://password-hashing.net/)
+
+Description:
+Password hashing winner of  PHC.
+
+Outputs:
+Variable
+
+Uses:
+Highest resistance against GPU cracking attacks,  safest against side-channel attacks.
