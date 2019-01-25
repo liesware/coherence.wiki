@@ -12,3 +12,48 @@ Variable
 
 Uses:
 Highest resistance against GPU cracking attacks,  safest against side-channel attacks.
+
+# How to ???
+
+```
+import socket
+import json
+import os,binascii
+
+def sending(message):
+	ip = '127.0.0.1'
+	port = 6613
+	BUFFER_SIZE = 65536
+	s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+	s.connect((ip, port))
+	s.send(message)
+	data = s.recv(BUFFER_SIZE)
+	s.close()
+	return data
+
+def argon(data_js):
+	req=json.loads(data_js)
+	print "Hash passwd \n " + json.dumps(req) +"\n"
+	data_js_n=sending(json.dumps(req))
+	answ=json.loads(data_js_n)
+	print "Recived Argon2 hash: \n" + (json.dumps(answ)) +"\n\n\n"
+	verify= '{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2i","plaintext": "Hello world!","hex":0,"pwd":"", "operation":"verify"}';
+	req=json.loads(verify)
+	req["pwd"]=answ["hash"]
+	print "Verify passwd \n " + json.dumps(req) +"\n"
+	data_js_n=sending(json.dumps(req))
+	answ_1=json.loads(data_js_n)
+	print "Recived Argon verification: \n" + (json.dumps(answ_1)) +"\n\n\n"
+
+
+argon2='{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2i","plaintext": "Hello world!","t_cost":10,"m_cost":16,"parallelism":4,\
+"salt":"ABABABABABABABABABABABABABABABAB","hashlen":32, "hex":0, "operation":"hash"}'
+
+argon(argon2)
+
+```
+In order to understand t_cost, m_cost, parallelism and salt parameters, please read [spec](https://github.com/P-H-C/phc-winner-argon2)
+
+In this tutorial We are protecting user's credentials with TLS and Argon2. It means the information is protected in motion, at rest, in use. 
+
+[End to end user credentials protection](https://scotch.io/@liesware/end-to-end-user-credentials-protection)
