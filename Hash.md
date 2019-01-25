@@ -2,6 +2,19 @@
 
 [HASH  Functions class](https://www.youtube.com/watch?v=tLkHk__-M6Q&index=20&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
 
+### Security
+```
+Symmetric  |   ECC   |  DH/DSA/RSA  | HASH
+-----------+---------+--------------+-----
+    80     |   163   |     1024     | 160 
+   112     |   233   |     2048     | 224
+   128     |   283   |     3072     | 256
+   192     |   409   |     7680     | 384
+   256     |   571   |    15360     | 512
+
+            Comparable Key Sizes (in bits)
+```
+
 ## SHA3
 [spec](https://csrc.nist.gov/projects/hash-functions/sha-3-project)
 
