@@ -111,7 +111,7 @@ data_js='{"version":1,"algorithm":"SHA_1","type":"file","file":"mayhem.txt"}'
 In this example we get SHA_1 for _mayhem.txt_ file
 
 * On _"type":"file"_ the parameter _"hex"_ isn't needed
-* On _"file":"route to file"_ indicates where is the file
+* On _"file":"route to file"_ indicates where is the file. It depends on where Coherence is running.
 * On _data_js["type"]_ can be _file_ or _string_ 
 * _type_ indicates if you are going to apply the algorithm on a file or on a string.
 
