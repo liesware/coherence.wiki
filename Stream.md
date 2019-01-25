@@ -12,6 +12,10 @@ Stream cipher and eStream winner.
 Uses:
 Performance is very impportant.
 
+Key size: varibale
+
+Iv size: 128 bits
+
 ## Salsa20
 [spec](http://www.ecrypt.eu.org/stream/salsa20pf.html)
 
@@ -21,6 +25,9 @@ Stream cipher and eStream winner.
 Uses:
 Performance is very impportant.
 
+Key size: varibale
+
+Iv size: 64 bits
 
 # How to ???
 
@@ -59,3 +66,5 @@ data_js='{"algorithm":"SOSEMANUK","plaintext":"Hello world!","hex":0,"iv":"b0569
 "version":1,"key":"7f685ba92789f0d8d421038f2b1b4fcd73be586d81795ec3ab7939975b7b896e","operation":"enc","type":"string"}'
 stream(data_js)
 ```
+
+In this example we encrypt and decrypt _Hello world!_ string with the key and iv given
