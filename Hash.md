@@ -116,8 +116,14 @@ In this example we get SHA_1 for _mayhem.txt_ file
 * _type_ indicates if you are going to apply the algorithm on a file or on a string.
 
 
-Json to hash
+Json to hash string
 
 ```
-{"version":1,"algorithm":" hash function","type":" string or file","plaintext":"your string", "hex":BOOL}
+{"version":1,"algorithm":" hash flavor","type":"string","plaintext":"your string", "hex":BOOL}
+```
+
+Json to hash file
+
+```
+{"version":1,"algorithm":"hash flavor","type":"file","file":"your file"}
 ```
