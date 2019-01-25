@@ -110,4 +110,4 @@ data_js='{"version":1,"algorithm":"SHA_1","type":"file","file":"mayhem.txt"}'
 In this example we get SHA_1 for _mayhem.txt_ file
 
 * On _"type":"file"_  the parameter _"hex"_ isn't needed
-* On _data_js["type"]_ can be _file_ or -string_ 
+* On _data_js["type"]_ can be _file_ or _string_ 
