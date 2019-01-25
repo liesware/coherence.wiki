@@ -24,7 +24,7 @@ Performance is very impportant.
 
 # How to ???
 
-```
+```python
 import socket
 import json
 import os,binascii
