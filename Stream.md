@@ -71,10 +71,39 @@ In this example we encrypt and decrypt _Hello world!_ string with the key and iv
 
 On _data_js["algorithm"]_ can be _SOSEMANUK_ or _SALSA20_
 
-json to enc string (any and iv depends on algorithm you chose)
+Json to enc string (key and iv depends on algorithm you chose)
 
-```json
+```Json
 {"algorithm":"estream flavor","plaintext":"your string","hex": BOOL,"iv":"Hex stringsize=16,32",
 "version":1,"key":"Hex stringsize=32-64","operation":"enc","type":"string"}
 
 ```
+
+
+Json to dec string (key and iv depends on algorithm you chose)
+
+```Json
+{"algorithm":"estream flavor","plaintext":"your hex enc string ","iv":"Hex stringsize=16,32",
+"version":1,"key":"Hex stringsize=32-64","operation":"dec","type":"string"}
+
+``` 
+
+***
+
+
+Json to enc file (key and iv depends on algorithm you chose)
+
+```Json
+{"algorithm":"estream flavor","file":"your file","iv":"Hex stringsize=16,32",
+"version":1,"key":"Hex stringsize=32-64","operation":"enc","type":"file"}
+
+```
+
+Json to dec file (key and iv depends on algorithm you chose)
+
+```Json
+{"algorithm":"estream flavor","file":"your file","iv":"Hex stringsize=16,32",
+"version":1,"key":"Hex stringsize=32-64","operation":"dec","type":"file"}
+
+```
+
