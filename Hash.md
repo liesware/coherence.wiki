@@ -111,3 +111,9 @@ In this example we get SHA_1 for _mayhem.txt_ file
 
 * On _"type":"file"_  the parameter _"hex"_ isn't needed
 * On _data_js["type"]_ can be _file_ or _string_ 
+
+Json to hash
+
+```
+{"version":1,"algorithm":" hash function","type":" string or file","plaintext":"your string", "hex":BOOL}
+```
