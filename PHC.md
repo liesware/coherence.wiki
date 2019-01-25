@@ -65,14 +65,14 @@ In order to understand t_cost, m_cost, parallelism and salt parameters, please r
 Json to hash
 
 ```
-{ "version": 1 , "algorithm":"ARGON2" ,"family":"","plaintext": "your password","t_cost":INT,"m_cost":INT,"parallelism":INT,\
+{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2 flavor","plaintext": "your password","t_cost":INT,"m_cost":INT,"parallelism":INT,\
 "salt":"hex string","hashlen":INT, "hex": BOOL, "operation":"hash"}
 
 ```
 Json to verify
 
 ```
-{ "version": 1 , "algorithm":"ARGON2" ,"family":"","plaintext": "your password","hex":BOOL,"pwd":"Hex (hash arong2 string) ", "operation":"verify"}
+{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2 flavor","plaintext": "your password","hex":BOOL,"pwd":"Hex (hash arong2 string) ", "operation":"verify"}
 
 ```
 
