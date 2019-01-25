@@ -71,6 +71,7 @@ def sending(message):
 	s.connect((ip, port))
 	s.send(message)
 	data = s.recv(BUFFER_SIZE)
+        print data
 	s.close()
 	return data
 
