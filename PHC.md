@@ -48,10 +48,10 @@ def argon(data_js):
 	print "Recived Argon verification: \n" + (json.dumps(answ_1)) +"\n\n\n"
 
 
-argon2='{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2i","plaintext": "Hello world!","t_cost":10,"m_cost":16,"parallelism":4,\
+argon2_js='{ "version": 1 , "algorithm":"ARGON2" ,"family":"argon2i","plaintext": "Hello world!","t_cost":10,"m_cost":16,"parallelism":4,\
 "salt":"ABABABABABABABABABABABABABABABAB","hashlen":32, "hex":0, "operation":"hash"}'
 
-argon(argon2)
+argon(argon2_js)
 
 ```
 
