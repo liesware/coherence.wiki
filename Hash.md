@@ -95,7 +95,7 @@ In this example we get SHA3_512 for _Hello world!_ string
 
 * On _data_js["algorithm"]_ can be one of _{SHA3_512, SHA3_384, SHA3_256, SHA3_224, SHA_512, SHA_384, SHA_256, SHA_224, SHA_1, WHIRLPOOL, BLAKE2B}_
 
-```json
+```python
 data_js='{"version":1,"algorithm":"WHIRLPOOL","type":"string","plaintext":"48656c6c6f20776f726c64210d0a0d0a","hex":1}'
 ```
 In this example We get WHIRLPOOL for _48656c6c6f20776f726c64210d0a0d0_ string.
@@ -105,7 +105,7 @@ In this example We get WHIRLPOOL for _48656c6c6f20776f726c64210d0a0d0_ string.
 * _hex_ parameter only applies for when _"type":"string"_
 * _hex_ parameter indicates if the string is hex or ascii.
 
-```json
+```python
 data_js='{"version":1,"algorithm":"SHA_1","type":"file","file":"mayhem.txt"}'
 ```
 In this example we get SHA_1 for _mayhem.txt_ file
