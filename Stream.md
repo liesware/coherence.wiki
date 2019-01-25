@@ -68,3 +68,13 @@ stream(data_js)
 ```
 
 In this example we encrypt and decrypt _Hello world!_ string with the key and iv given
+
+On _data_js["algorithm"]_ can be _SOSEMANUK_ or _SALSA20_
+
+json to enc string (any and iv depends on algorithm you chose)
+
+```json
+{"algorithm":"estream flavor","plaintext":"your string","hex": BOOL,"iv":"Hex stringsize=16,32",
+"version":1,"key":"Hex stringsize=32-64","operation":"enc","type":"string"}
+
+```
