@@ -12,7 +12,7 @@ Stream cipher and eStream winner.
 Uses:
 Performance is very impportant.
 
-Key size: varibale
+Key size: 128, 256 bits
 
 Iv size: 128 bits
 
