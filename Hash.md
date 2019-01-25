@@ -103,14 +103,18 @@ In this example We get WHIRLPOOL for _48656c6c6f20776f726c64210d0a0d0_ string.
 * _"hex":0_ indicates the string is a ascii string
 * When hex doesn't appear indicates the same as _"hex":0_
 * _hex_ parameter only applies for when _"type":"string"_
+* _hex_ parameter indicates if the string is hex or ascii.
 
 ```
 data_js='{"version":1,"algorithm":"SHA_1","type":"file","file":"mayhem.txt"}'
 ```
 In this example we get SHA_1 for _mayhem.txt_ file
 
-* On _"type":"file"_  the parameter _"hex"_ isn't needed
+* On _"type":"file"_ the parameter _"hex"_ isn't needed
+* On _"file":"route to file"_ indicates where is the file
 * On _data_js["type"]_ can be _file_ or _string_ 
+* _type_ indicates if you are going to apply the algorithm on a file or on a string.
+
 
 Json to hash
 
