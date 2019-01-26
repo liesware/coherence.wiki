@@ -4,7 +4,7 @@
 
 [DES algorithm video  - 2](https://www.youtube.com/watch?v=l-7YW06BFNs&index=6&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
 
-In order to understand _hex_ and _type_ parameters read [HASH](https://github.com/liesware/coherence/wiki/Hash) 
+In order to understand _hex_ and _type_ parameters read [Hash](https://github.com/liesware/coherence/wiki/Hash) 
 
 In order to understand encryption and decryption read [Stream](https://github.com/liesware/coherence/wiki/Stream)
 
