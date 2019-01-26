@@ -1,6 +1,6 @@
 # Hash
 
-[HASH  Functions class](https://www.youtube.com/watch?v=tLkHk__-M6Q&index=20&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
+[HASH functions video](https://www.youtube.com/watch?v=tLkHk__-M6Q&index=20&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
 
 ### Security
 ```
