@@ -10,6 +10,10 @@ In order to understand _hex_ and _type_ parameters read [HASH](https://github.co
 
 [spec](http://www.quadibloc.com/crypto/co040401.htm)
 
+[AES algorithm video - 1](https://www.youtube.com/watch?v=x1v2tX4_dkQ&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy&index=7)
+
+[AES algorithm video - 2](https://www.youtube.com/watch?v=NHuibtoL_qk&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy&index=8)
+
 Description:
 Block cipher and AES winner.
 
@@ -103,3 +107,10 @@ Iv: 128 bits.
 
 Uses:
 General propuse, alternative to AES.
+
+***
+
+# Modes of Operation
+
+[Modes of Operation video](https://www.youtube.com/watch?v=4FBgb2uobWI&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy&index=9)
+
