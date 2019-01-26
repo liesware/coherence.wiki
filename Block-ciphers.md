@@ -13,8 +13,9 @@ In order to understand _hex_ and _type_ parameters read [HASH](https://github.co
 Description:
 Block cipher and AES winner.
 
-Security:
-128, 192, 256.
+Key:128, 192, 256 bits.
+
+Iv: 128 bits.
 
 Uses:
 General propuse, Performance is impportant, FIPS 197, NIST.
@@ -24,8 +25,9 @@ General propuse, Performance is impportant, FIPS 197, NIST.
 Description:
 Block cipher and AES finalist.
 
-Security:
-128, 192, 256.
+Key: 128, 192, 256 bits.
+
+Iv: 128 bits.
 
 Uses:
 General propuse, alternative to  AES.
@@ -35,8 +37,9 @@ General propuse, alternative to  AES.
 Description:
 Block cipher and AES finalist.
 
-Security:
-128, 192, 256.
+Key: 128, 192, 256 bits.
+
+Iv: 128 bits.
 
 Uses:
 General propuse, alternative to  AES.
@@ -46,8 +49,9 @@ General propuse, alternative to  AES.
 Description:
 Block cipher and AES finalist.
 
-Security:
-128, 192, 256.
+Key: 128, 192, 256 bits.
+
+Iv: 128 bits.
 
 Uses:
 General propuse, alternative to  AES.
@@ -57,8 +61,9 @@ General propuse, alternative to  AES.
 Description:
 Block cipher and AES finalist.
 
-Security:
-128, 192, 256.
+Key: 128, 192, 256 bits.
+
+Iv: 128 bits.
 
 Uses:
 General propuse, alternative to  AES.
@@ -68,8 +73,9 @@ General propuse, alternative to  AES.
 Description:
 Block cipher and AES finalist.
 
-Security:
-256.
+Key: 256 bits.
+
+Iv:  128 bits.
 
 Uses:
 General propuse, alternative to  AES.
@@ -79,8 +85,9 @@ General propuse, alternative to  AES.
 Description:
 Block cipher, The cipher has been approved for use by the ISO/IEC, the European Union's NESSIE project, the Japanese CRYPTREC.
 
-Security:
-128, 192, 256.
+Key: 128, 192, 256 bits.
+
+Iv: 128 bits.
 
 Uses:
 General propuse, alternative to AES.
