@@ -18,3 +18,69 @@ Security:
 
 Uses:
 General propuse, Performance is impportant, FIPS 197, NIST.
+
+## RC6
+
+Description:
+Block cipher and AES finalist.
+
+Security:
+128, 192, 256.
+
+Uses:
+General propuse, alternative to  AES.
+
+## MARS
+
+Description:
+Block cipher and AES finalist.
+
+Security:
+128, 192, 256.
+
+Uses:
+General propuse, alternative to  AES.
+
+## Twofish
+
+Description:
+Block cipher and AES finalist.
+
+Security:
+128, 192, 256.
+
+Uses:
+General propuse, alternative to  AES.
+
+## Serpent
+
+Description:
+Block cipher and AES finalist.
+
+Security:
+128, 192, 256.
+
+Uses:
+General propuse, alternative to  AES.
+
+## CAST-256
+
+Description:
+Block cipher and AES finalist.
+
+Security:
+256.
+
+Uses:
+General propuse, alternative to  AES.
+
+## Camellia
+
+Description:
+Block cipher, The cipher has been approved for use by the ISO/IEC, the European Union's NESSIE project, the Japanese CRYPTREC.
+
+Security:
+128, 192, 256.
+
+Uses:
+General propuse, alternative to AES.
