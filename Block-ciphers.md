@@ -6,6 +6,8 @@
 
 In order to understand _hex_ and _type_ parameters read [HASH](https://github.com/liesware/coherence/wiki/Hash) 
 
+In order to understand encryption and decryption read [Stream](https://github.com/liesware/coherence/wiki/Stream)
+
 ## AES
 
 [spec](http://www.quadibloc.com/crypto/co040401.htm)
