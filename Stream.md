@@ -1,6 +1,10 @@
 # eStream
 [eStream project](http://www.ecrypt.eu.org/stream/index.html)
 
+[Stream ciphers video  - 1 ](https://www.youtube.com/watch?v=AELVJL0axRs&index=3&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
+
+[Stream ciphers video  - 2 ](https://www.youtube.com/watch?v=sKUhFpVxNWc&index=4&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
+
 In order to understand _hex_ and _type_ parameters read [HASH](https://github.com/liesware/coherence/wiki/Hash) 
 
 ## Sosemanuk
