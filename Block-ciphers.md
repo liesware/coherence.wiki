@@ -114,3 +114,24 @@ General propuse, alternative to AES.
 
 [Modes of Operation video](https://www.youtube.com/watch?v=4FBgb2uobWI&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy&index=9)
 
+## CTR
+
+[spec](ps://en.wikipedia.org/wiki/Block_cipher_mode_of_operation)
+
+Description:
+Block cipher mode
+
+Uses:
+Performance is important.
+
+## GCM
+
+[spec](https://en.wikipedia.org/wiki/Galois/Counter_Mode)
+
+Description:
+Block cipher mode
+
+Uses:
+Authenticated encryption.
+
+# How to ???
