@@ -22,6 +22,8 @@ General propuse, Performance is impportant, FIPS 197, NIST.
 
 ## RC6
 
+[spec](https://en.wikipedia.org/wiki/RC6)
+
 Description:
 Block cipher and AES finalist.
 
@@ -33,6 +35,8 @@ Uses:
 General propuse, alternative to  AES.
 
 ## MARS
+
+[spec](http://www.quadibloc.com/crypto/co040406.htm)
 
 Description:
 Block cipher and AES finalist.
@@ -46,6 +50,8 @@ General propuse, alternative to  AES.
 
 ## Twofish
 
+[spec](https://www.schneier.com/academic/twofish/)
+
 Description:
 Block cipher and AES finalist.
 
@@ -57,6 +63,8 @@ Uses:
 General propuse, alternative to  AES.
 
 ## Serpent
+
+[spec](http://www.cl.cam.ac.uk/~rja14/serpent.html)
 
 Description:
 Block cipher and AES finalist.
@@ -70,6 +78,8 @@ General propuse, alternative to  AES.
 
 ## CAST-256
 
+[spec](http://www.quadibloc.com/crypto/co040410.htm)
+
 Description:
 Block cipher and AES finalist.
 
@@ -81,6 +91,8 @@ Uses:
 General propuse, alternative to  AES.
 
 ## Camellia
+
+[spec](https://info.isl.ntt.co.jp/crypt/eng/camellia/)
 
 Description:
 Block cipher, The cipher has been approved for use by the ISO/IEC, the European Union's NESSIE project, the Japanese CRYPTREC.
