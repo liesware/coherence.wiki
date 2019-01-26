@@ -31,7 +31,7 @@ General propuse, 3GPP TS 35.231, FIPS 202 , SP 800-185. TUAK, NIST, FIPS.
 ## SHA2 & SHA1
 [spec](https://csrc.nist.gov/publications/detail/fips/180/4/final)
 
-[SHA1 - class](https://www.youtube.com/watch?v=JIhZWgJA-9o&index=21&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
+[SHA1 video](https://www.youtube.com/watch?v=JIhZWgJA-9o&index=21&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy)
 
 Description:
 NSA cryptographic hash functions.
