@@ -2,15 +2,15 @@
 
 In order to understand _hex_ and _type_ parameters read [Hash](https://github.com/liesware/coherence/wiki/Hash) 
 
-## CMAC
+## VMAC
 
-[spec](https://csrc.nist.gov/publications/detail/sp/800-38b/archive/2005-05-01)
+[spec](http://www.fastcrypto.org/vmac/)
 
 Description:
-Message authentication code based on block cipher.
+Message authentication code based on universal hash.
 
-Uses:
-When a block cipher is more readily available than a hash function
+Uses: 
+High performance on 64-bit machines
 
 # How to ???
 
