@@ -13,7 +13,7 @@
 
 [Poly1305](https://github.com/liesware/coherence/wiki/Poly1305)
 
-[Stream ciphers (Sosemanuk, Salsa20)](https://github.com/liesware/coherence/wiki/Stream)
+[Stream ciphers (Sosemanuk, Salsa20)](https://github.com/liesware/coherence/wiki/Stream-ciphers)
 
 [Block ciphers (AES, RC6, MARS, Twofish, Serpent, CAST-256, Camellia, SPECK, SIMECK)](https://github.com/liesware/coherence/wiki/Block-ciphers)
 
