@@ -127,7 +127,7 @@ IoT
 
 Key: 128 bits.
 
-Iv: 128 bits.
+Iv: 64 bits.
 
 Uses:
 IoT
