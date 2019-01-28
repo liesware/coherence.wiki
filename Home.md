@@ -17,7 +17,7 @@
 
 [Block ciphers (AES, RC6, MARS, Twofish, Serpent, CAST-256, Camellia, SPECK, SIMECK)](https://github.com/liesware/coherence/wiki/Block-ciphers)
 
-HMAC
+[HMAC](https://github.com/liesware/coherence/wiki/HMAC)
 
 CMAC
 
