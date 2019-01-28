@@ -37,7 +37,7 @@ data_js='{"version":1,"algorithm":"VMAC","type":"string","plaintext":"Hello worl
 sending(data_js)
 
 ```
-Calculate VMAC-AES to string _"Hello world!"_ with the key given.
+Calculate VMAC-AES to string _"Hello world!"_ with the key and iv given.
 
 On _data_js["family"]_ can be one of _{"aes", "rc6", "mars","serpent","twofish', "cast256"}_
 
