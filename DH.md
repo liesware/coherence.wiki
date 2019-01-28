@@ -1,3 +1,5 @@
+[Diffie-Hellman video](https://www.youtube.com/watch?v=aeOzBCbwxUo&list=PL6N5qY2nvvJE8X75VkXglSrVhLv1tVcfy&index=13)
+
 ## DH
 
 [spec](https://tools.ietf.org/html/rfc2631)
@@ -65,7 +67,7 @@ dh(dh_gen)
 
 In this example we generate keys for A and B, and we make a key exchange between A and B.
 
-ON _"family"_ parameneter can be _{"modp256","modp160","modp224"}_
+On _"family"_ parameneter can be _{"modp256","modp160","modp224"}_
 
 ***
 
