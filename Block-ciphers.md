@@ -110,6 +110,28 @@ Iv: 128 bits.
 Uses:
 General propuse, alternative to AES.
 
+## Speck128
+
+[spec](https://eprint.iacr.org/2013/404.pdf)
+
+Key: 128, 192, 256 bits.
+
+Iv: 128 bits.
+
+Uses:
+IoT
+
+## Simeck64
+
+[spec](https://eprint.iacr.org/2015/612.pdf)
+
+Key: 128 bits.
+
+Iv: 128 bits.
+
+Uses:
+IoT
+
 ***
 
 # Modes of Operation
