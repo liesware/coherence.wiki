@@ -5,17 +5,17 @@
  |_____  |_____| |     | |______ |    \_ |______ |  \_| |_____  |______
 </pre>
 
-Rand 
+[Rand](https://github.com/liesware/coherence/wiki/Rand) 
 
-Hash
+[Hash](https://github.com/liesware/coherence/wiki/Hash)
 
-Argon2
+[Argon2](https://github.com/liesware/coherence/wiki/PHC)
 
-Poly1305
+[Poly1305](https://github.com/liesware/coherence/wiki/Poly1305)
 
-Stream ciphers (Sosemanuk, Salsa20)
+[Stream ciphers (Sosemanuk, Salsa20)](https://github.com/liesware/coherence/wiki/Stream)
 
-Block ciphers (AES, RC6, MARS, Twofish, Serpent, CAST-256, Camellia, SPECK, SIMECK)
+[Block ciphers (AES, RC6, MARS, Twofish, Serpent, CAST-256, Camellia, SPECK, SIMECK)](https://github.com/liesware/coherence/wiki/Block-ciphers)
 
 HMAC
 
