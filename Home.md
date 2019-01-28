@@ -27,7 +27,7 @@
 
 [RSA](https://github.com/liesware/coherence/wiki/RSA)
 
-Diffie Hellman
+[Diffie Hellman](https://github.com/liesware/coherence/wiki/DH)
 
 ECDSA
 
