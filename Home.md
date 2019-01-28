@@ -19,7 +19,7 @@
 
 [HMAC](https://github.com/liesware/coherence/wiki/HMAC)
 
-CMAC
+[CMAC](https://github.com/liesware/coherence/wiki/CMAC)
 
 VMAC
 
