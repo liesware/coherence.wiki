@@ -206,3 +206,45 @@ stream(data_js)
 In this example we encrypt and decrypt Hello world! string using AES with the key and iv given in CTR mode.
 
 On data_js["algorithm"] can be one of _{AES, RC6, MARS, Twofish, SERPENT, CAST256, CAMELLIA, SPECK128, SIMECK64 }_
+
+
+```python
+#!/usr/bin/env python
+
+import socket
+import json
+import os,binascii
+
+def sending(message):
+	ip = '127.0.0.1'
+	port = 6613
+	BUFFER_SIZE = 65536
+	s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+	s.connect((ip, port))
+	s.send(message)
+	data = s.recv(BUFFER_SIZE)
+	s.close()
+	return data
+
+def stream(data_js):
+	req=json.loads(data_js)
+	print "Enc \n " + json.dumps(req) +"\n"
+	data_js_n=sending(json.dumps(req))
+	answ=json.loads(data_js_n)
+	print "Recived enc: \n" + (json.dumps(answ)) +"\n\n\n"
+	dec='{"algorithm":"AES","plaintext":"","iv":"b05691ef92cb9c9bb05691ef92cb9c9b",\
+	"version":1,"key":"b05691ef92cb9c9bb05691ef92cb9c9b","operation":"dec","type":"string", "mode":"gcm" ,"adata":"ABCD"}'
+	req=json.loads(dec)
+	req["plaintext"]=answ["result"]
+	print "Dec \n " + json.dumps(req) +"\n"
+	data_js_n=sending(json.dumps(req))
+	answ2=json.loads(data_js_n)
+	print "Recived dec: \n" + (json.dumps(answ2)) +"\n\n\n"
+
+
+data_js='{ "version": 1 , "algorithm":"AES" , "type":"string", "plaintext": "Hello world!", "hex": 0,"operation":"enc",\
+"key":"b05691ef92cb9c9bb05691ef92cb9c9b","iv":"b05691ef92cb9c9bb05691ef92cb9c9b", "mode":"gcm" ,"adata":"ABCD"}'
+stream(data_js)
+
+
+```
