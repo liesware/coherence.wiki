@@ -42,7 +42,7 @@ On _data_js["family"]_ can be one of _{"aes", "rc6", "mars","serpent","twofish',
 Json to HMAC string
 ```json
 {"version":1,"algorithm":"CMAC","type":"string","plaintext":"your string","hex":BOOL,
-"key":"hex string","family":"block flavor"}
+"key":"Hex stringsize=32-64","family":"block flavor"}
 
 ```
 
@@ -50,6 +50,6 @@ Json to HMAC file
 
 ```json
 {"version":1,"algorithm":"CMAC","type":"file","file":"your file",
-"key":"hex string","family":"block flavor"}
+"key":"Hex stringsize=32-64","family":"block flavor"}
 
 ```
