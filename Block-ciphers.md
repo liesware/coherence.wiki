@@ -245,6 +245,9 @@ def stream(data_js):
 data_js='{ "version": 1 , "algorithm":"AES" , "type":"string", "plaintext": "Hello world!", "hex": 0,"operation":"enc",\
 "key":"b05691ef92cb9c9bb05691ef92cb9c9b","iv":"b05691ef92cb9c9bb05691ef92cb9c9b", "mode":"gcm" ,"adata":"ABCD"}'
 stream(data_js)
-
-
 ```
+
+In this example we encrypt and decrypt Hello world! string using AES with the key,iv,adata given in GCM mode.
+
+On data_js["algorithm"] can be one of _{AES, RC6, MARS, Twofish, SERPENT, CAST256, CAMELLIA, SPECK128}_
+
