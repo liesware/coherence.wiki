@@ -31,8 +31,8 @@ def sending(message):
 	s.close()
 	return data
 
-data_js='data_js='{"version":1,"algorithm":"CMAC","type":"string","plaintext":"Hello world!",\
-"hex":0,"key":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}''
+data_js='{"version":1,"algorithm":"CMAC","type":"string","plaintext":"Hello world!",\
+"hex":0,"key":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}'
 sending(data_js)
 ```
 Calculate CMAC-AES to string _"Hello world!"_ with the key given.
