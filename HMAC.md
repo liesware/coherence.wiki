@@ -13,3 +13,30 @@ Message authentication code based on hash.
 
 Uses:
 General porpuse
+
+# How to ???
+
+```python
+import socket
+import json
+import os,binascii
+
+def sending(message):
+	ip = '127.0.0.1'
+	port = 6613
+	BUFFER_SIZE = 65536
+	s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+	s.connect((ip, port))
+	s.send(message)
+	data = s.recv(BUFFER_SIZE)
+        print data
+	s.close()
+	return data
+
+data_js='{"version":1,"algorithm":"HMAC","type":"string","plaintext":"Hello world!","hex":0,\
+"key":"0123456789ABCDEF0123456789ABCDEF","family":"sha3_512"}'
+sending(data_js)
+```
+Calculate HMAC-SHA3_512 to string _"Hello world!"_ with the key given.
+
+On _data_js["family"]_ can be one of {sha3_512, sha3_384, sha3_256, sha3_224, sha_512, sha_384, sha_256, sha_224, sha_1 ,whirlpool)
