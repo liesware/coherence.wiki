@@ -15,6 +15,8 @@ Discrete logarithm problem
 Uses:
 Digital signatures
 
+* It only supports "type":"string"
+
 # How to ???
 
 ```python
@@ -62,8 +64,6 @@ dsa(dsa_gen,1024)
 ```
 
 In this example we generate a DSA key (1024 bits), we sign _"Hello world!"_ and validate it.
-
-It only supports _"type":"string"_
 
 ***
 
