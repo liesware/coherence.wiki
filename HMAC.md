@@ -39,4 +39,4 @@ sending(data_js)
 ```
 Calculate HMAC-SHA3_512 to string _"Hello world!"_ with the key given.
 
-On _data_js["family"]_ can be one of {sha3_512, sha3_384, sha3_256, sha3_224, sha_512, sha_384, sha_256, sha_224, sha_1 ,whirlpool)
+On _data_js["family"]_ can be one of _{sha3_512, sha3_384, sha3_256, sha3_224, sha_512, sha_384, sha_256, sha_224, sha_1 ,whirlpool}_
