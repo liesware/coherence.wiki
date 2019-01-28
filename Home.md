@@ -38,3 +38,5 @@ ECDH
 NTRU
 
 QTesla
+
+[Json reference](https://github.com/liesware/coherence/wiki/Json-reference)
