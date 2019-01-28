@@ -19,6 +19,8 @@ Integer Factoriation
 Uses:
 Encrypt, digital signatures
 
+* It only supports "type":"string"
+
 # How to ???
 
 ```python
@@ -84,7 +86,6 @@ rsa(rsa_gen,1024)
 
 In this example we generate a RSA key (1024 bits), sign and validate _"Hello world!"_ string, we enc and dec _"Hello world!"_ string.
 
-It only supports "type":"string"
 
 ***
 
