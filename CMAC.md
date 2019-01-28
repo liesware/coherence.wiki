@@ -35,7 +35,7 @@ data_js='data_js='{"version":1,"algorithm":"CMAC","type":"string","plaintext":"H
 "hex":0,"key":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}''
 sending(data_js)
 ```
-Calculate HMAC-SHA3_512 to string _"Hello world!"_ with the key given.
+Calculate CMAC-AES to string _"Hello world!"_ with the key given.
 
 On _data_js["family"]_ can be one of _{"aes", "rc6", "mars","serpent","twofish', "cast256"}_
 
@@ -53,6 +53,3 @@ Json to HMAC file
 "key":"hex string","family":"block flavor"}
 
 ```
-
-
-
