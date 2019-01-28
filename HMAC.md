@@ -51,7 +51,7 @@ Json to HMAC string
 Json to HMAC file
 
 ```json
-{"version":1,"algorithm":"HMAC","type":"file","file":"your file","
+{"version":1,"algorithm":"HMAC","type":"file","file":"your file",
 "key":"hex string","family":"hash flavor"}
 
 ```
