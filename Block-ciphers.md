@@ -158,6 +158,9 @@ Block cipher mode
 Uses:
 Authenticated encryption.
 
+* It only support _"type":"string"_
+* It doesn't support _"algorithm":"SIMECK64"_
+
 # How to ???
 
 ```python
