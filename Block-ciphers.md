@@ -251,3 +251,22 @@ In this example we encrypt and decrypt Hello world! string using AES with the ke
 
 On data_js["algorithm"] can be one of _{AES, RC6, MARS, Twofish, SERPENT, CAST256, CAMELLIA, SPECK128}_
 
+***
+
+Json to enc string (key and iv depends on algorithm you chose) in CTR mode
+```json
+{ "version": 1 , "algorithm":"block flavor" , "type":"string", "plaintext": "your string", "hex":BOOL,
+"operation":"enc", "key":"Hex stringsize=32-64","iv":"Hex stringsize=16-32", "mode":"ctr"}
+```
+
+
+Json to dec string (key and iv depends on algorithm you chose) in CTR mode
+```json
+{ "version": 1 , "algorithm":"block flavor" , "type":"string", "plaintext": "your hex enc string ", 
+"operation":"dec", "key":"Hex stringsize=32-64","iv":"Hex stringsize=16-32", "mode":"ctr"}
+```
+* To enc/dec a file you need to change _"type":"string" -> "type":"file" , "plaintext": "your hex enc string " -> "file":"your file"_
+
+* To use enc/dec GCM  mode you need to change _"mode":"ctr"->"mode":"gcm"_ , add _"adata":"your string"_ and _"hex"_ parameters
+
+* _"hex"_ parameter apply for _"string"_ and _"adata"_ parameter
