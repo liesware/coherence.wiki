@@ -21,7 +21,7 @@
 
 [CMAC](https://github.com/liesware/coherence/wiki/CMAC)
 
-VMAC
+[VMAC](https://github.com/liesware/coherence/wiki/VMAC)
 
 DSA
 
