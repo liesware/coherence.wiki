@@ -54,7 +54,8 @@ print "Recived dec NTRU: \n" + (json.dumps(answ_2)) +"\n"
 ```
 In this example we generate a NTRU key (EES1499EP1), we enc and dec _"Hello world!"_ string.
 
-On _"parameter"_ can be one of_{"EES449EP1", "EES613EP1","EES761EP1","EES677EP1","EES887EP1","EES1087EP1","EES1087EP2","EES1171EP1","EES1499EP1"}_
+On _"parameter"_ can be one of_{"EES449EP1", "EES613EP1","EES761EP1","EES677EP1",
+"EES887EP1","EES1087EP1","EES1087EP2","EES1171EP1","EES1499EP1"}_
 
 ***
 
