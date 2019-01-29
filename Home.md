@@ -37,6 +37,6 @@
 
 [NTRU](https://github.com/liesware/coherence/wiki/NTRU)
 
-[QTesla]()
+[QTesla](https://github.com/liesware/coherence/wiki/Qtesla)
 
 [Json reference](https://github.com/liesware/coherence/wiki/Json-reference)
