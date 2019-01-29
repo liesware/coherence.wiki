@@ -73,7 +73,7 @@ Json to generate
 {"operation": "gen", "version": 1, "length": INT, "algorithm": "DSA"}
 ```
 
-* Length can be 1024, 2048 and 3096
+* Length can be 1024, 2048 and 3072
 
 Json to sign string
 
