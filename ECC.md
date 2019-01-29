@@ -108,22 +108,26 @@ Json to gen
 
 Json to enc
 ```json
-{ "version": 1 , "algorithm":"ECIES", "type":"string", "hex":BOOL,"pubkey": "your hex pubkey" ,"operation":"enc", "plaintext":"your string" ,"curve":"curve flavor"}
+{ "version": 1 , "algorithm":"ECIES", "type":"string", "hex":BOOL,"pubkey": "your hex pubkey",
+"operation":"enc", "plaintext":"your string" ,"curve":"curve flavor"}
 ``` 
 
 Json to dec
 ```json
-{ "version": 1 , "algorithm":"ECIES", "type":"string","privkey": "your hex privkey" ,"operation":"dec", "plaintext":"your hex enc string" ,"curve":"curve flavor"}
+{ "version": 1 , "algorithm":"ECIES", "type":"string","privkey": "your hex privkey" ,
+"operation":"dec", "plaintext":"your hex enc string" ,"curve":"curve flavor"}
 ``` 
 
 Json to sign
 ```json
-{ "version": 1 , "algorithm":"ECDSA", "type":"string","plaintext": "your string", "hex":BOOL,"privkey": " your hex pirvkey" ,"operation":"sign","curve":"curve flavor"}
+{ "version": 1 , "algorithm":"ECDSA", "type":"string","plaintext": "your string", "hex":BOOL,
+"privkey": " your hex pirvkey" ,"operation":"sign","curve":"curve flavor"}
 ``` 
 
 Json to verify
 ```json
-{ "version": 1 , "algorithm":"ECDSA", "type":"string","plaintext": "your string", "hex":BOOL,"pubkey": "your hex pubkey" ,"sign":"your hex signature","operation":"verify","curve":"curve flavor"}
+{ "version": 1 , "algorithm":"ECDSA", "type":"string","plaintext": "your string", "hex":BOOL,
+"pubkey": "your hex pubkey" ,"sign":"your hex signature","operation":"verify","curve":"curve flavor"}
 ``` 
 
 
