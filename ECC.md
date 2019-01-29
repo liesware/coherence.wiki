@@ -19,6 +19,8 @@ Discrete logarithm problem
 Uses:
 Encrypt
 
+* It only supports "type":"string"
+
 ## ECDSA
 
 [spec](https://www.nist.gov/publications/digital-signature-standard-dss-2)
@@ -31,6 +33,8 @@ Discrete logarithm problem
 
 Uses:
 Digital signatures
+
+* It only supports "type":"string"
 
 # How to ???
 
