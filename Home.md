@@ -35,7 +35,7 @@
 
 [ECDH](https://github.com/liesware/coherence/wiki/ECDH)
 
-[NTRU]()
+[NTRU](https://github.com/liesware/coherence/wiki/NTRU)
 
 [QTesla]()
 
