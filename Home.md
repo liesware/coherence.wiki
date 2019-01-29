@@ -29,14 +29,14 @@
 
 [Diffie Hellman](https://github.com/liesware/coherence/wiki/DH)
 
-ECDSA
+[ECDSA](https://github.com/liesware/coherence/wiki/ECC)
 
-ECIES
+[ECIES](https://github.com/liesware/coherence/wiki/ECC)
 
-ECDH
+[ECDH]()
 
-NTRU
+[NTRU]()
 
-QTesla
+[QTesla]()
 
 [Json reference](https://github.com/liesware/coherence/wiki/Json-reference)
