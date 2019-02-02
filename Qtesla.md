@@ -78,6 +78,6 @@ Json to sign
 
 Json to verify
 ```json
-{"version":1,"algorithm":"QTESLA", "operation":"sign", "type":"string" ,"parameter":"qtesla flavor", 
+{"version":1,"algorithm":"QTESLA", "operation":"verify", "type":"string" ,"parameter":"qtesla flavor", 
 "plaintext":"your string",  "hex":BOOL , "pubkey": "your hex pubkey", "sign":"your hex signature"}
 ```
