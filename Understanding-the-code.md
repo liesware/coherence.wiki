@@ -29,11 +29,84 @@ In this file is main function. We create a tcp server with libuv, validate the i
 * [libuv sample](https://github.com/trevnorris/libuv-examples)
 * [libuv-dox-examples](https://github.com/thlorenz/libuv-dox/tree/master/examples)
 
-# parsing.c
+# parsing.h
 * _PARSING()_ parse the json input with _Parsingjson()_ ,and address the algorithm to its functions
 * _parse_log_ parse the log, basically delete sensitive information like private keys with _Clear2json()_
 
 ### Further reading
 * [rapidjson intro](http://rapidjson.org/md_doc_tutorial.html)
   
+# parse-func.h
+In this file we can find functions to validate inputs from json client input.
+
+# crypt-argon2.h
+Functions to process argon2 requests
+
+### Further reading
+
+
+# crypt-block.h
+Functions to process block cipher requests
+
+### Further reading
+
+
+# crypt-dh.h
+Functions to process Diffie-Hellman requests
+
+### Further reading
+
+
+# crypt-dsa.h
+Functions to process DSA requests
+
+### Further reading
+
+
+# crypt-ecc.h
+Functions to process Elliptic Curves requests
+
+### Further reading
+
+
+# crypt-hash.h
+Functions to process HASh requests
+
+### Further reading
+
+
+# crypt-mac.h
+Functions to process MAC requests
+
+### Further reading
+
+
+# crypt-ntru.h
+Functions to process NTRU requests
+
+### Further reading
+
+
+# crypt-oqs.h
+Functions to process Post Quantum Algorithms requests
+
+### Further reading
+
+
+# crypt-rand.h
+Functions to process Rand numbers generation requests
+
+### Further reading
+
+
+# crypt-rsa.h
+Functions to process RSA requests
+
+### Further reading
+
+
+# crypt-stream.h
+Functions to process Stream Ciphers requests
+
+### Further reading
 
