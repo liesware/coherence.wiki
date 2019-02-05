@@ -49,37 +49,39 @@ Functions to process argon2 requests
 Functions to process block cipher requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/Block_Cipher)
+* [aes example](https://www.cryptopp.com/wiki/Advanced_encryption_standard)
 
 # crypt-dh.h
 Functions to process Diffie-Hellman requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/Diffie-Hellman)
 
 # crypt-dsa.h
 Functions to process DSA requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/Digital_Signature_Algorithm)
 
 # crypt-ecc.h
 Functions to process Elliptic Curves requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/Elliptic_Curve_Cryptography)
 
 # crypt-hash.h
 Functions to process HASh requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/Hash_Functions)
 
 # crypt-mac.h
 Functions to process MAC requests
 
 ### Further reading
-
+* [hmac example](https://www.cryptopp.com/wiki/HMAC)
+* [cmac example] (https://www.cryptopp.com/wiki/CMAC)
 
 # crypt-ntru.h
 Functions to process NTRU requests
@@ -97,16 +99,16 @@ Functions to process Post Quantum Algorithms requests
 Functions to process Rand numbers generation requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/RandomNumberGenerator)
 
 # crypt-rsa.h
 Functions to process RSA requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/RSA_Cryptography)
 
 # crypt-stream.h
 Functions to process Stream Ciphers requests
 
 ### Further reading
-
+* [example](https://www.cryptopp.com/wiki/Stream_Cipher)
