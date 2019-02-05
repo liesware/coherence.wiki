@@ -43,7 +43,7 @@ In this file we can find functions to validate inputs from json client input.
 Functions to process argon2 requests
 
 ### Further reading
-
+* [example](https://github.com/P-H-C/phc-winner-argon2/blob/master/src/argon2.c) 
 
 # crypt-block.h
 Functions to process block cipher requests
@@ -85,13 +85,13 @@ Functions to process MAC requests
 Functions to process NTRU requests
 
 ### Further reading
-
+* [example](https://github.com/tbuktu/libntru)
 
 # crypt-oqs.h
 Functions to process Post Quantum Algorithms requests
 
 ### Further reading
-
+* [example](https://github.com/open-quantum-safe/liboqs/blob/master/tests/example_sig.c)
 
 # crypt-rand.h
 Functions to process Rand numbers generation requests
