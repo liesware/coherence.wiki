@@ -88,6 +88,10 @@ In this example we generate a RSA key (1024 bits), sign and validate _"Hello wor
 
 
 ***
+The default hash function to sign is sha3_256, you can change by adding _"hash_sign"_ and can be one of  _{"sha3_512","sha3_384","sha3_256","sha3_224","sha_512","sha_384","sha_256","sha_224","sha_1","whirlpool"}_ 
+
+***
+
 
 Json to gen
 ```json
