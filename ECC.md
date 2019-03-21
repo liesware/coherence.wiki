@@ -103,6 +103,10 @@ In this example we generate a ECC key (secp256k1), sign and validate "Hello worl
 On _"curve"_ can be one of _{"brainpoolP512r1","secp521r1","brainpoolP384r1","secp384r1","brainpoolP320r1","brainpoolP256r1",
 "secp256k1","sect571r1","sect571k1","sect409r1","sect409k1","sect283r1","sect283k1"}_
 
+The default hash function to sign is sha3_256, you can change by adding _"hash_sign"_ and can be one of  _{"sha3_512","sha3_384","sha3_256","sha3_224","sha_512","sha_384","sha_256","sha_224","sha_1","whirlpool"}_ 
+
+***
+
 ***
 
 Json to gen
