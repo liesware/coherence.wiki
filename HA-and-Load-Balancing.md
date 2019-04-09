@@ -7,7 +7,7 @@ In order to scale Coherence , we need to consider these facts:
 * Coherence uses a buffer size of suggested_size [65536](http://docs.libuv.org/en/v1.x/handle.html)
 * Coherence receives data in one-shot and performs the operation
 
-The main point is the load balancer has the buffer size as Coherence, for HAproxy  the parameter is:
+The main point is the load balancer has the same buffer size as Coherence, for HAproxy  the parameter is:
 
 _tune.bufsize 128000_
 
