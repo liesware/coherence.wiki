@@ -8,7 +8,7 @@ In order to scale Coherence , we need to consider these facts:
 
 The balance algorithm depends on if your code keeps the connection open or close on each operation.
 
-`
+```
 global
     log         127.0.0.1 local2
     chroot      /var/lib/haproxy
@@ -35,4 +35,4 @@ backend Coherence-HA
     option tcp-check
     server node1 127.0.0.1:6614 check port 6614
     server node2 127.0.0.1:6615 check port 6615
-`
+```
