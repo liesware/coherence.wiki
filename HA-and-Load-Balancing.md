@@ -11,7 +11,16 @@ The main point is the load balancer has the same buffer size as Coherence, for H
 
 _tune.bufsize 128000_
 
-[HAProxy](https://www.haproxy.com/blog/load-balancing-affinity-persistence-sticky-sessions-what-you-need-to-know/)
+## Processes 
+
+Some of operations on Cryptography are very CPU-intensive, so to scale on a machine the recommendation is:
+
+* Coherence processes= Total_cpu_cores - 2
+* The remaining cores, one is for HAProxy and one is for system.
+
+This parameters depends on your own needs.
+
+## [HAProxy](https://www.haproxy.com/blog/load-balancing-affinity-persistence-sticky-sessions-what-you-need-to-know/)
 
 The balance algorithm depends on if your code keeps the connection open or close on each operation.
 If the client close the connection on each request roundrobin works fine, an example for this config on HAProxy is:
