@@ -2,13 +2,20 @@
 
 In order to scale Coherence , we need to consider these facts:
 * Coherence is stateless
+* Coherence binds on one TCP port
 * Coherence closes the connection only when we client closes the connection
 * Coherence uses a buffer size of suggested_size [65536](http://docs.libuv.org/en/v1.x/handle.html)
 * Coherence receives data in one-shot and performs the operation
 
+The main point is the load balancer has the buffer size as Coherence, for HAproxy  the parameter is:
+
+_tune.bufsize 128000_
+
+[HAProxy](https://www.haproxy.com/blog/load-balancing-affinity-persistence-sticky-sessions-what-you-need-to-know/)
+
 The balance algorithm depends on if your code keeps the connection open or close on each operation.
-For [HAPROXY](https://www.haproxy.com/blog/load-balancing-affinity-persistence-sticky-sessions-what-you-need-to-know/)
-If the client close the connection on each request roundrobin works fine. 
+If the client close the connection on each request roundrobin works fine, an example for this config on HAProxy is:
+ 
 
 ```
 global
@@ -37,6 +44,7 @@ backend Coherence-HA
 ```
 
 ***
+If the connection is long-term, persistence is ok, you can use stick-table or ip hash.
 
 ```
 global
