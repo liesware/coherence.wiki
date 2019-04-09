@@ -65,4 +65,6 @@ This index starts from easy to more complex json and algorithms, you can find so
 
 * [QTesla](https://github.com/liesware/coherence/wiki/Qtesla)
 
+* [HA and Load Balancing](https://github.com/liesware/coherence/wiki/HA-and-Load-Balancing)
+
 * [Json reference](https://github.com/liesware/coherence/wiki/Json-reference)
