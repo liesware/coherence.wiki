@@ -61,6 +61,8 @@ This index starts from easy to more complex json and algorithms, you can find so
 
 * [ECDH](https://github.com/liesware/coherence/wiki/ECDH)
 
+* [Curve25519](https://github.com/liesware/coherence/wiki/Curve-25519)
+
 * [NTRU](https://github.com/liesware/coherence/wiki/NTRU)
 
 * [QTesla](https://github.com/liesware/coherence/wiki/Qtesla)
