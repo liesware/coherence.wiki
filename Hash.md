@@ -67,6 +67,14 @@ Outputs:
 Uses:
 Performance is impportant, RFC 7693,  
 
+## SipHash
+[spec](https://131002.net/siphash/siphash.pdf)
+
+Description: SipHash is a family of pseudorandom functions (a.k.a. keyed hash functions) optimized for speed on short messages.Target applications include network traffic authentication and defense against hash-flooding DoS attacks. 
+
+Outputs:
+128
+
 # How to ???
 
 ```python
@@ -93,7 +101,7 @@ sending(data_js)
 ```
 In this example we get SHA3_512 for _Hello world!_ string 
 
-* On _data_js["algorithm"]_ can be one of _{SHA3_512, SHA3_384, SHA3_256, SHA3_224, SHA_512, SHA_384, SHA_256, SHA_224, SHA_1, WHIRLPOOL, BLAKE2B}_
+* On _data_js["algorithm"]_ can be one of _{SHA3_512, SHA3_384, SHA3_256, SHA3_224, SHA_512, SHA_384, SHA_256, SHA_224, SHA_1, WHIRLPOOL, BLAKE2B, SIPHASH}_
 
 ```python
 data_js='{"version":1,"algorithm":"WHIRLPOOL","type":"string","plaintext":"48656c6c6f20776f726c64210d0a0d0a","hex":1}'
