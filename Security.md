@@ -10,8 +10,9 @@ The main point are:
 Countermeasures:
 
 1. Never expose Coherence directly to internet.
-2. If you expose it, create a proxy with acl or something like that.
-3. Create its own user ans its own work_dir
+1. Never expose Coherence directly to internet.
+2. If you expose it, create a proxy with acl or something like that at least.
+3. Create its own user and its own work_dir
 4. Turn on selinux.
 5. Configure your firewall. 
 
