@@ -69,4 +69,8 @@ This index starts from easy to more complex json and algorithms, you can find so
 
 * [HA and Load Balancing](https://github.com/liesware/coherence/wiki/HA-and-Load-Balancing)
 
+* [Security](https://github.com/liesware/coherence/wiki/Security)
+
+* [Openssl](https://github.com/liesware/coherence/wiki/Openssl)
+
 * [Json reference](https://github.com/liesware/coherence/wiki/Json-reference)
