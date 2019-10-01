@@ -1,16 +1,5 @@
 # HA and Load Balancing
 
-In order to scale Coherence , we need to consider these facts:
-* Coherence is stateless
-* Coherence binds on one TCP port
-* Coherence closes the connection only when we client closes the connection
-* Coherence uses a buffer size of suggested_size [65536](http://docs.libuv.org/en/v1.x/handle.html)
-* Coherence receives data in one-shot and performs the operation
-
-The main point is the load balancer has the same buffer size as Coherence, for HAproxy  the parameter is:
-
-_tune.bufsize 128000_
-
 ## Processes 
 
 Some of operations on Cryptography are very CPU-intensive, so to scale on a machine the recommendation is:
