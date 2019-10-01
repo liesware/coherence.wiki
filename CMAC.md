@@ -15,21 +15,15 @@ When a block cipher is more readily available than a hash function
 # How to ???
 
 ```python
-import socket
+import requests
 import json
 import os,binascii
 
 def sending(message):
-	ip = '127.0.0.1'
-	port = 6613
-	BUFFER_SIZE = 65536
-	s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-	s.connect((ip, port))
-	s.send(message)
-	data = s.recv(BUFFER_SIZE)
-        print data
-	s.close()
-	return data
+	url = 'http://127.0.0.1:6613/'
+	response = requests.post(url, data=message)
+	print response.content
+	return response.content
 
 data_js='{"version":1,"algorithm":"CMAC","type":"string","plaintext":"Hello world!",\
 "hex":0,"key":"0123456789ABCDEF0123456789ABCDEF","family":"aes"}'
