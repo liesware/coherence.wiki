@@ -40,8 +40,8 @@ global
 
 frontend Coherence
     bind 0.0.0.0:6613
-    mode tcp
-    option tcplog
+    mode http
+    option httplog
     timeout client  1m
     balance roundrobin
     default_backend Coherence-HA
