@@ -1,3 +1,6 @@
+# This page is no longer supported
+# Go to [here](https://liesware.gitbook.io/coherence/) 
+
 # Welcome to the Coherence wiki!
 <pre>
  _______  _____  _     _ _______  ______ _______ __   _ _______ _______
